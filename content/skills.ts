@@ -11,6 +11,16 @@ export const skills: Skill[] = [
   { title: "Next.js", image: "/images/skills/nextjs.svg", category: "Frontend" },
   { title: "Gatsby", image: "/images/skills/gatsby.svg", category: "Frontend" },
   { title: "Angular", image: "/images/skills/angular.svg", category: "Frontend" },
+  {
+    title: "React Native",
+    image: "/images/skills/react.svg",
+    category: "Mobile",
+  },
+  {
+    title: "Flutter",
+    image: "/images/skills/icon_flutter.svg",
+    category: "Mobile",
+  },
   { title: "Node.js", image: "/images/skills/nodejs.svg", category: "Backend" },
   { title: "NestJS", image: "/images/skills/nestjs.svg", category: "Backend" },
   {

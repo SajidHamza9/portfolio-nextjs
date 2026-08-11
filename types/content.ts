@@ -32,6 +32,7 @@ export interface Service {
 export type SkillCategory =
   | "Languages"
   | "Frontend"
+  | "Mobile"
   | "Backend"
   | "DevOps & Cloud"
   | "Tools";

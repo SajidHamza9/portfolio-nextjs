@@ -14,6 +14,7 @@ import { Group, GroupHeader, GroupLabel, Grid } from "./styles";
 const CATEGORY_ORDER: SkillCategory[] = [
   "Languages",
   "Frontend",
+  "Mobile",
   "Backend",
   "DevOps & Cloud",
   "Tools",
