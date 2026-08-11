@@ -52,10 +52,12 @@ const AboutMe = () => {
                 <MdEmail />
                 {email}
               </ContactLink>
-              <ContactLink href={`tel:+${tel}`}>
-                <MdPhone />
-                {`+${tel}`}
-              </ContactLink>
+              {tel && (
+                <ContactLink href={`tel:+${tel}`}>
+                  <MdPhone />
+                  {`+${tel}`}
+                </ContactLink>
+              )}
               <Item>
                 <MdLocationOn />
                 {address}
