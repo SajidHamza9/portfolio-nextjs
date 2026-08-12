@@ -29,9 +29,8 @@ const ContactFormInner = () => {
       </Container>
       <Container $maxWidth="md">
         <Text>
-          Interested in hiring me for your project or just want to say hi? You
-          can fill in the contact form below or send me an email to{" "}
-          <span>sajidhaamza@gmail.com</span>
+          Interested in hiring me for your project or just want to say hi? Fill
+          in the contact form below and I&apos;ll get back to you.
         </Text>
         <Text>
           Want to get connected? Follow me on the social channels below.

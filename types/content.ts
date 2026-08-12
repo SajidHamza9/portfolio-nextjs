@@ -1,6 +1,6 @@
 export interface About {
   bio: string;
-  email: string;
+  email?: string;
   tel?: string;
   address: string;
   photo: string;

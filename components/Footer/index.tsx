@@ -1,6 +1,6 @@
 "use client";
 
-import { FaGithub, FaLinkedin, FaInstagram, FaEnvelope, FaArrowUp } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaInstagram, FaArrowUp } from "react-icons/fa";
 import scrollTo from "@/lib/scrollTo";
 import { about } from "@/content/about";
 import {
@@ -81,9 +81,6 @@ const Footer = () => {
               aria-label="Instagram profile"
             >
               <FaInstagram />
-            </SocialLink>
-            <SocialLink href={`mailto:${about.email}`} aria-label="Send an email">
-              <FaEnvelope />
             </SocialLink>
           </Socials>
         </TopBar>

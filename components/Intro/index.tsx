@@ -53,12 +53,11 @@ const Intro = () => {
           </div>
           <div>
             <OutlinedButton
+              as="button"
               data-aos="fade-left"
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              onClick={() => scrollTo("#projects")}
             >
-              view resume
+              view my work
             </OutlinedButton>
           </div>
         </BtnRow>

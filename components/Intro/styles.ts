@@ -98,6 +98,7 @@ export const ContainedButton = styled.button`
   margin: 0 auto;
   text-decoration: none;
   text-align: center;
+  white-space: nowrap;
   cursor: pointer;
 `;
 
@@ -114,6 +115,8 @@ export const OutlinedButton = styled.a`
   margin: 0 auto;
   text-decoration: none;
   text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
 `;
 
 export const Section = styled.section`

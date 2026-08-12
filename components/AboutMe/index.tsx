@@ -45,13 +45,17 @@ const AboutMe = () => {
                 ))}
               </Certifications>
 
-              <SimpleTitle>
-                For business inquiries feel free to get in touch with me at:
-              </SimpleTitle>
-              <ContactLink href={`mailto:${email}`}>
-                <MdEmail />
-                {email}
-              </ContactLink>
+              {(email || tel) && (
+                <SimpleTitle>
+                  For business inquiries feel free to get in touch with me:
+                </SimpleTitle>
+              )}
+              {email && (
+                <ContactLink href={`mailto:${email}`}>
+                  <MdEmail />
+                  {email}
+                </ContactLink>
+              )}
               {tel && (
                 <ContactLink href={`tel:+${tel}`}>
                   <MdPhone />
