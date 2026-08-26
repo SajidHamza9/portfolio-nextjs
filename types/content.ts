@@ -43,12 +43,18 @@ export interface Skill {
   category: SkillCategory;
 }
 
+export interface ExperienceProject {
+  name?: string;
+  summary: string;
+  highlights?: string[];
+  tech: string[];
+}
+
 export interface Experience {
   role: string;
   company: string;
   type: string;
   period: string;
   location: string;
-  description: string;
-  tags: string[];
+  projects: ExperienceProject[];
 }

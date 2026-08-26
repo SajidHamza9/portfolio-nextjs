@@ -8,14 +8,17 @@ import {
   Card,
   Header,
   Role,
-  Company,
-  Meta,
+  Type,
   Period,
-  Badge,
+  SubHeader,
+  Company,
   Location,
-  Description,
-  Tags,
-  Tag,
+  Project,
+  ProjectSummary,
+  ProjectName,
+  Highlights,
+  Tech,
+  TechLabel,
 } from "./styles";
 
 type ExperienceItemProps = ExperienceType & {
@@ -28,8 +31,7 @@ const ExperienceItem = ({
   type,
   period,
   location,
-  description,
-  tags,
+  projects,
   animation,
 }: ExperienceItemProps) => {
   return (
@@ -37,20 +39,35 @@ const ExperienceItem = ({
       <Dot />
       <Card data-aos={animation}>
         <Header>
-          <Role>{role}</Role>
-          <Company>{company}</Company>
-        </Header>
-        <Meta>
-          <Badge>{type}</Badge>
+          <Role>
+            {role} <Type>({type})</Type>
+          </Role>
           <Period>{period}</Period>
+        </Header>
+        <SubHeader>
+          <Company>{company}</Company>
           <Location>{location}</Location>
-        </Meta>
-        <Description>{description}</Description>
-        <Tags>
-          {tags.map((tag) => (
-            <Tag key={tag}>{tag}</Tag>
-          ))}
-        </Tags>
+        </SubHeader>
+
+        {projects.map((project, index) => (
+          <Project key={project.name ?? index}>
+            <ProjectSummary>
+              {project.name && <ProjectName>{project.name}</ProjectName>}
+              {project.name ? " — " : ""}
+              {project.summary}
+            </ProjectSummary>
+            {project.highlights && project.highlights.length > 0 && (
+              <Highlights>
+                {project.highlights.map((highlight, i) => (
+                  <li key={i}>{highlight}</li>
+                ))}
+              </Highlights>
+            )}
+            <Tech>
+              <TechLabel>Tech:</TechLabel> {project.tech.join(", ")}
+            </Tech>
+          </Project>
+        ))}
       </Card>
     </Item>
   );
