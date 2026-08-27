@@ -2,28 +2,36 @@ import type { Service } from "@/types/content";
 
 export const services: Service[] = [
   {
-    title: "Web Development",
+    title: "Backend Development",
     description:
-      "Powerful and modern web applications built with JavaScript & TypeScript on a robust, scalable architecture.",
-    image: "/images/services/web.svg",
+      "Robust, scalable server-side systems and APIs built with clean architecture and a focus on performance and reliability.",
+    image: "/images/services/backend.svg",
     features: [
-      "React, Next.js & Angular",
-      "Node.js APIs",
-      "Scalable architecture",
+      "Node.js & REST/GraphQL APIs",
+      "Databases & data modeling",
+      "Auth, caching & scalability",
     ],
   },
   {
-    title: "Mobile Development",
+    title: "Frontend Development",
     description:
-      "Native and cross-platform mobile apps using the best tools and technologies available.",
-    image: "/images/services/mobile.svg",
-    features: ["Cross-platform", "Native performance", "App Store ready"],
+      "Fast, responsive and accessible web interfaces built with modern JavaScript & TypeScript frameworks.",
+    image: "/images/services/frontend.svg",
+    features: [
+      "React, Next.js & Angular",
+      "Responsive, accessible UI",
+      "Performance optimization",
+    ],
   },
   {
-    title: "UI/UX Design",
+    title: "Cloud & DevOps",
     description:
-      "Web and mobile apps with beautiful and smooth UI/UX designs that provide a better user experience.",
-    image: "/images/services/design.svg",
-    features: ["Design systems", "Responsive layouts", "Smooth interactions"],
+      "Automated, cloud-native infrastructure and CI/CD pipelines for reliable, repeatable and scalable deployments.",
+    image: "/images/services/cloud.svg",
+    features: [
+      "CI/CD pipelines",
+      "Docker & containerization",
+      "AWS & cloud infrastructure",
+    ],
   },
 ];
