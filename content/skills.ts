@@ -7,6 +7,12 @@ export const skills: Skill[] = [
     image: "/images/skills/typescript.svg",
     category: "Languages",
   },
+  {
+    title: "Python",
+    image: "/images/skills/python.svg",
+    category: "Languages",
+  },
+  { title: "Java", image: "/images/skills/java.svg", category: "Languages" },
   { title: "React", image: "/images/skills/react.svg", category: "Frontend" },
   { title: "Next.js", image: "/images/skills/nextjs.svg", category: "Frontend" },
   { title: "Gatsby", image: "/images/skills/gatsby.svg", category: "Frontend" },
@@ -23,6 +29,11 @@ export const skills: Skill[] = [
   },
   { title: "Node.js", image: "/images/skills/nodejs.svg", category: "Backend" },
   { title: "NestJS", image: "/images/skills/nestjs.svg", category: "Backend" },
+  {
+    title: "Spring Boot",
+    image: "/images/skills/spring.svg",
+    category: "Backend",
+  },
   {
     title: "Docker",
     image: "/images/skills/docker.svg",

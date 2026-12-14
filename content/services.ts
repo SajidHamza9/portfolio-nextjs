@@ -7,9 +7,9 @@ export const services: Service[] = [
       "Robust, scalable server-side systems and APIs built with clean architecture and a focus on performance and reliability.",
     image: "/images/services/backend.svg",
     features: [
-      "Node.js & REST/GraphQL APIs",
-      "Databases & data modeling",
-      "Auth, caching & scalability",
+      "REST & GraphQL API design",
+      "Database design & data modeling",
+      "Authentication, caching & scalability",
     ],
   },
   {

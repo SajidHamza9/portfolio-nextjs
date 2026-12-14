@@ -9,7 +9,7 @@ import { Analytics } from "@vercel/analytics/next";
 
 const siteUrl = "https://www.sajidhamza.dev";
 const description =
-  "Hamza Sajid is a Full Stack Software Engineer specialized in JavaScript & TypeScript, building modern web applications backed by solid cloud infrastructure. AWS Certified Developer and DevOps Engineer.";
+  "Hamza Sajid is a Full Stack Software Engineer, building modern web applications backed by solid cloud infrastructure. AWS Certified Developer and DevOps Engineer.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
